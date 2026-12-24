@@ -4,7 +4,9 @@
 
 Música original per als teus vídeos, jocs, pòdcasts i locals, encara que no siguis músic. Digues per a què la vols, tria un estil i Mibla la compon al teu ordinador en pocs segons.
 
-**[Descarrega Mibla per a Mac](https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Mac-arm64.dmg)** (Apple Silicon, macOS 13 o posterior)
+<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Mac-arm64.dmg"><img src="docs/baixa-mac.png" alt="Descarrega Mibla per a Mac" width="300"></a>&nbsp;&nbsp;<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Windows.exe"><img src="docs/baixa-windows.png" alt="Descarrega Mibla per a Windows" width="300"></a>
+
+Per a Mac amb Apple Silicon (macOS 13 o posterior) i per a Windows 10 o 11 de 64 bits. [Com s'instal·la](#installar-la)
 
 ![L'app de Mibla amb una cançó sonant](docs/app.png)
 
@@ -21,12 +23,19 @@ La pots fer servir on vulguis, també en projectes comercials, sense pagar drets
 
 <img src="docs/mobil.png" alt="Mibla al mòbil" width="280">
 
-## Instal·lar-la al Mac
+## Instal·lar-la
+
+### Mac
 
 1. Obre `Mibla-Mac-arm64.dmg` i arrossega Mibla a Aplicacions.
 2. Obre Mibla. Si macOS diu que no en pot verificar l'origen, ves a Configuració del Sistema, Privacitat i seguretat, i prem «Obre igualment». Només cal fer-ho un cop.
 
-Per ara no hi ha descàrrega per a Mac amb Intel ni per a Windows.
+### Windows
+
+1. Obre `Mibla-Windows.exe`. S'instal·la sola, sense permisos d'administrador, i deixa una drecera a l'escriptori.
+2. Si Windows mostra «Windows ha protegit el teu PC», prem «Més informació» i després «Executa igualment». Surt perquè l'instal·lador encara no està signat.
+
+Per ara no hi ha versió per a Mac amb Intel.
 
 ## Fer-la servir amb Claude
 

@@ -2,11 +2,11 @@
 
 # Mibla
 
-Música original per als teus vídeos, jocs, pòdcasts i locals, encara que no siguis músic. Digues per a què la vols, tria un estil i Mibla la compon al teu ordinador en pocs segons.
+Música original per als teus vídeos, jocs, pòdcasts i locals, encara que no siguis músic. Digues per a què la vols, tria un estil i Mibla la compon al teu ordinador o al teu mòbil en pocs segons.
 
-<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Mac-arm64.dmg"><img src="docs/baixa-mac.png" alt="Descarrega Mibla per a Mac" width="300"></a>&nbsp;&nbsp;<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Windows.exe"><img src="docs/baixa-windows.png" alt="Descarrega Mibla per a Windows" width="300"></a>
+<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Mac-arm64.dmg"><img src="docs/baixa-mac.png" alt="Descarrega Mibla per a Mac" width="300"></a>&nbsp;&nbsp;<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Windows.exe"><img src="docs/baixa-windows.png" alt="Descarrega Mibla per a Windows" width="300"></a>&nbsp;&nbsp;<a href="https://github.com/Jsolee/mibla-app/releases/latest/download/Mibla-Android.apk"><img src="docs/baixa-android.png" alt="Descarrega Mibla per a Android" width="300"></a>
 
-Per a Mac amb Apple Silicon (macOS 13 o posterior) i per a Windows 10 o 11 de 64 bits. [Com s'instal·la](#installar-la)
+Per a Mac amb Apple Silicon (macOS 13 o posterior), per a Windows 10 o 11 de 64 bits i per a Android 11 o posterior. [Com s'instal·la](#installar-la)
 
 ![L'app de Mibla amb una cançó sonant](docs/app.png)
 
@@ -21,7 +21,11 @@ Per a Mac amb Apple Silicon (macOS 13 o posterior) i per a Windows 10 o 11 de 64
 
 La pots fer servir on vulguis, també en projectes comercials, sense pagar drets a Mibla. L'únic que no pots fer és registrar-la com a pròpia a Content ID o a una entitat de gestió.
 
-<img src="docs/mobil.png" alt="Mibla al mòbil" width="280">
+## Al mòbil
+
+![Les tres pantalles de l'app: crear, escoltar i la col·lecció](docs/mobil.png)
+
+Tota la música es compon dins del telèfon, sense connexió. Continua sonant amb la pantalla apagada, es controla des de la pantalla de bloqueig i es comparteix en MP3 amb un toc.
 
 ## Instal·lar-la
 
@@ -35,7 +39,12 @@ La pots fer servir on vulguis, també en projectes comercials, sense pagar drets
 1. Obre `Mibla-Windows.exe`. S'instal·la sola, sense permisos d'administrador, i deixa una drecera a l'escriptori.
 2. Si Windows mostra «Windows ha protegit el teu PC», prem «Més informació» i després «Executa igualment». Surt perquè l'instal·lador encara no està signat.
 
-Per ara no hi ha versió per a Mac amb Intel.
+### Android
+
+1. Baixa `Mibla-Android.apk` des del mòbil i obre'l.
+2. Si Android ho demana, permet instal·lar aplicacions des del navegador. Surt perquè l'app no ve de Google Play.
+
+Per ara no hi ha versió per a Mac amb Intel, i la d'iPhone encara és en proves.
 
 ## Fer-la servir amb Claude
 
